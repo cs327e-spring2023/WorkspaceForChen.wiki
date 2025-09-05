@@ -10,7 +10,7 @@
 
 ![](https://github.com/cs327e-spring2023/WorkspaceForChen/blob/main/imgs/project_id.png)
 
-5. Next create a file named submission.json and input the following in it:
+5. Next create a file named submission.json (or edit it if it already exists) and put the following in it:
 ```
 {
      "commit-id":"[PASTE COMMIT ID HERE]",
