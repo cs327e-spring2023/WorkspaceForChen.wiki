@@ -17,4 +17,4 @@
      "project-id":"[PASTE PROJECT ID HERE]"
 }
 ```
-6. Save the file and upload this as your submission to canvas.
+6. Save the file and upload it as your submission to the relevant Canvas Project assignment.
